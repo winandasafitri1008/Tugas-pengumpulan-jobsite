@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda - Toko Sembako Sejahtera</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fdfaf3; 
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      display: grid;
+      grid-template-areas:
+        "header header header"
+        "sidebar1 content sidebar2"
+        "footer footer footer";
+      grid-template-columns: 200px 1fr 200px;
+      gap: 15px;
+      padding: 15px;
+    }
+
+    header {
+      grid-area: header;
+      background: linear-gradient(to right, #d2b48c, #f5deb3);
+      text-align: center;
+      padding: 25px;
+      border-radius: 12px;
+      color: #3b2f2f;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      animation: fadeInDown 1s ease;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-style: italic;
+    }
+
+    .sidebar1, .sidebar2 {
+      background-color: #faebd7;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      animation: fadeIn 1.2s ease;
+    }
+
+    .sidebar1 h3, .sidebar2 h3 {
+      margin-top: 0;
+      border-bottom: 2px solid #deb887;
+      padding-bottom: 5px;
+      color: #5a4636;
+    }
+
+    .sidebar1 ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .sidebar1 ul li {
+      margin: 10px 0;
+    }
+
+    .sidebar1 ul li a {
+      text-decoration: none;
+      color: #3b2f2f;
+      font-weight: bold;
+      transition: color 0.3s, padding-left 0.3s;
+      display: block;
+    }
+
+    .sidebar1 ul li a:hover {
+      color: #8b5e3c;
+      padding-left: 5px;
+    }
+
+    article {
+      grid-area: content;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease;
+    }
+
+    article h2 {
+      color: #5a4636;
+      border-left: 6px solid #deb887;
+      padding-left: 12px;
+      margin-top: 0;
+    }
+
+    .artikel {
+      margin-bottom: 25px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .artikel:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .artikel h3 a {
+      text-decoration: none;
+      color: #5a4636;
+      transition: color 0.3s;
+    }
+
+    .artikel h3 a:hover {
+      color: #8b5e3c;
+    }
+
+    .artikel img {
+      max-width: 200px; 
+      height: auto;
+      border-radius: 10px;
+      margin: 10px 0;
+      display: block;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .artikel img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      grid-area: footer;
+      background-color: #d2b48c;
+      text-align: center;
+      padding: 18px;
+      border-radius: 12px;
+      color: white;
+      font-weight: bold;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    }
+
+    /* Animasi halus */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Toko Sembako Sejahtera</h1>
+      <p>Menyediakan kebutuhan pokok dengan harga terjangkau</p>
+    </header>
+
+    <aside class="sidebar1">
+      <h3>Menu</h3>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="artikel1.html">Artikel 1</a></li>
+        <li><a href="artikel2.html">Artikel 2</a></li>
+        <li><a href="artikel3.html">Artikel 3</a></li>
+        <li><a href="artikel4.html">Artikel 4</a></li>
+      </ul>
+    </aside>
+
+    <article>
+      <h2>Artikel Terbaru</h2>
+
+      <div class="artikel">
+        <h3><a href="artikel1.html">Artikel 1: Beras</a></h3>
+        <img src="beras.jpg" alt="Beras">
+        <p>Beras merupakan makanan pokok masyarakat Indonesia. Kualitas beras yang baik akan berpengaruh pada kesehatan dan cita rasa makanan...</p>
+      </div>
+
+      <div class="artikel">
+        <h3><a href="artikel2.html">Artikel 2: Minyak Goreng</a></h3>
+        <img src="minyak botol.webp" alt="Minyak Goreng">
+        <p>Minyak goreng adalah bahan penting dalam setiap dapur. Pemilihan minyak goreng yang sehat akan menjaga tubuh tetap fit...</p>
+      </div>
+
+      <div class="artikel">
+        <h3><a href="artikel3.html">Artikel 3: Gula pasir</a></h3>
+        <img src="gulaku.jpg" alt="Gula Pasir">
+        <p>Gula memberikan energi cepat bagi tubuh. Namun, konsumsinya harus seimbang agar tidak menimbulkan masalah kesehatan...</p>
+      </div>
+
+      <div class="artikel">
+        <h3><a href="artikel4.html">Artikel 4: Telur</a></h3>
+        <img src="telurrrr.jpg" alt="Telur Ayam">
+        <p>Telur dikenal sebagai sumber protein berkualitas tinggi. Kandungan gizinya sangat baik untuk mendukung pertumbuhan...</p>
+      </div>
+    </article>
+
+    <aside class="sidebar2">
+      <h3>Info Toko</h3>
+      <p>📞 0878-3778-0805</p>
+      <p>📍 Jalan Adam Hanafi No. 123</p>
+    </aside>
+
+    <footer>
+      <p>&copy; 2025 Toko Sembako Sejahtera</p>
+    </footer>
+  </div>
+</body>
+</html>

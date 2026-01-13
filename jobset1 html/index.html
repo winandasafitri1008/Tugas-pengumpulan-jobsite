@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Otomotifku - Beranda</title>
+  <style>
+    body {
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      margin: 0; 
+      padding: 0;
+      background: #fdf1f5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #ff4d88, #ff99bb);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 1.1em;
+    }
+    nav {
+      background: #ff4d88;
+      text-align: center;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: white;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover { 
+      color: #ffe600; 
+    }
+    section {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+    article {
+      background: pink;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    article:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    article img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    article h2 {
+      margin: 0;
+      color: #ff4d88;
+    }
+    article p {
+      margin: 12px 0;
+      text-align: justify;
+    }
+    article a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      background: #ff4d88;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    article a:hover {
+      background: #e6005c;
+    }
+    footer {
+      background: #ff99bb;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Selamat Datang di Otomotifku</h1>
+    <p>Informasi dan Artikel Seputar Dunia Otomotif</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="artikel1.html">Artikel 1</a>
+    <a href="artikel2.html">Artikel 2</a>
+    <a href="profil.html">Profil</a>
+  </nav>
+
+  <section>
+    <article>
+      <img src="unnamed.jpg" alt="Sejarah Mobil">
+      <h2>Artikel 1: Sejarah Mobil</h2>
+      <p>Membahas awal mula perkembangan mobil dari abad ke-19 hingga sekarang, 
+      termasuk tokoh penemu dan revolusi otomotif yang mengubah dunia transportasi.</p>
+      <a href="artikel1.html">Baca selengkapnya...</a>
+    </article>
+    <article>
+      <img src="sport2.jpg" alt="Perkembangan Motor Sport">
+      <h2>Artikel 2: Perkembangan Motor Sport</h2>
+      <p>Menjelaskan inovasi dan teknologi terbaru dalam dunia sepeda motor sport, 
+      dari era klasik hingga motor sport modern dengan fitur canggih.</p>
+      <a href="artikel2.html">Baca selengkapnya...</a>
+    </article>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Otomotifku</p>
+  </footer>
+</body>
+</html>

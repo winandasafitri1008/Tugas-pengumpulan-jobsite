@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Artikel 2 - Minyak Goreng</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Georgia, serif;
+      background-color: #fdfbf7; /* cream putih */
+      margin: 0;
+      padding: 0;
+      line-height: 1.8;
+      color: #4b3832; /* coklat hangat */
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      background: linear-gradient(135deg, #e6ccb2, #f5e6d3);
+      color: #4b3832;
+      padding: 40px 20px;
+      border-radius: 0 0 25px 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      position: relative;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: #d9b38c;
+      border-radius: 2px;
+    }
+
+    /* ARTICLE */
+    article {
+      background: #fffdf9;
+      max-width: 950px;
+      margin: 50px auto;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+      animation: fadeIn 1s ease;
+    }
+
+    article p {
+      margin-bottom: 20px;
+      text-align: justify;
+      font-size: 1.08rem;
+    }
+
+    /* Drop cap */
+    article p:first-letter {
+      font-size: 2.4rem;
+      font-weight: bold;
+      float: left;
+      margin-right: 8px;
+      color: #b35900;
+    }
+
+    /* IMAGES */
+    .img-center {
+      display: block;
+      margin: 30px auto;
+      max-width: 90%;
+      border-radius: 16px;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .img-center:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .img-row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin: 30px 0;
+    }
+
+    .img-row img {
+      width: 270px;
+      border-radius: 16px;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .img-row img:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    /* LINK */
+    a {
+      color: #b35900;
+      font-weight: bold;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: #804000;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      margin: 40px 0 15px;
+      font-size: 0.9rem;
+      color: #5c4033;
+      padding: 12px;
+      background: #f2e2d2;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      max-width: 380px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    footer a {
+      font-size: 0.85rem; /* ukuran diperkecil */
+      font-weight: normal; /* biar lebih ringan */
+    }
+
+    /* Animasi Fade In */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Artikel 2: Minyak Goreng</h1>
+  </header>
+  <article>
+    <p>Minyak goreng merupakan salah satu bahan dapur yang tidak bisa dipisahkan dari kehidupan sehari-hari. Hampir setiap rumah tangga menggunakannya untuk mengolah berbagai macam masakan. Dari menggoreng tempe hingga menumis sayur, minyak goreng selalu menjadi pelengkap utama. Kehadirannya membuat makanan terasa lebih gurih dan lezat. Tidak heran jika minyak goreng selalu tersedia di dapur.</p>
+    
+    <img src="minyak botol.webp" alt="Botol Minyak Goreng" class="img-center">
+
+    <p>Minyak goreng memiliki berbagai macam jenis, mulai dari minyak kelapa sawit, minyak kelapa, hingga minyak jagung. Setiap jenis minyak memiliki kandungan dan manfaatnya masing-masing. Minyak jagung misalnya, dikenal lebih sehat karena rendah kolesterol. Sementara minyak kelapa banyak digunakan dalam masakan tradisional karena aromanya yang khas. Pemilihan minyak yang tepat dapat mendukung kesehatan tubuh.</p>
+    <p>Selain sebagai bahan masak, minyak goreng juga memiliki peran dalam menjaga tekstur makanan. Dengan teknik menggoreng yang tepat, makanan menjadi lebih renyah di luar namun tetap lembut di dalam. Teknik deep frying misalnya, sering digunakan untuk menghasilkan gorengan yang garing merata. Namun penggunaan minyak berlebih juga tidak baik bagi tubuh. Karena itu, bijaklah dalam menggunakan minyak goreng.</p>
+    
+    <div class="img-row">
+      <img src="gorengan.jpg" alt="Gorengan">
+      <img src="tumis.jpg" alt="Tumis Sayur">
+    </div>
+
+    <p>Dalam konteks kesehatan, penggunaan minyak goreng sebaiknya tidak berulang kali. Minyak yang dipakai berulang kali bisa menghasilkan zat berbahaya bagi tubuh. Oleh sebab itu, penting untuk mengganti minyak setelah beberapa kali pemakaian. Mengurangi konsumsi gorengan juga menjadi langkah bijak untuk menjaga kesehatan jantung. Dengan begitu, tubuh tetap sehat meskipun sering menikmati makanan lezat.</p>
+    <p>Selain itu, kini sudah banyak tersedia minyak goreng sehat yang diperkaya dengan vitamin A atau omega 3. Produk-produk tersebut dibuat untuk memberikan nilai tambah bagi kesehatan. Dengan memilih minyak goreng berkualitas, kita bisa tetap menikmati masakan lezat tanpa mengorbankan kesehatan. Keseimbangan dalam pola makan tetap menjadi kunci utama. Jadi, gunakan minyak goreng secara cerdas untuk hidup yang lebih sehat.</p>
+    
+    <img src="masakan.jpg" alt="Masakan dengan Minyak Goreng" class="img-center">
+
+    <footer>
+      <p><a href="index.html">⬅ Kembali ke Beranda</a></p>
+    </footer>
+  </article>
+</body>
+</html>

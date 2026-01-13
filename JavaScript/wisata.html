@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wisata Pulau Sumbawa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <button id="toggleBtn">☰</button>
+    <h1>Destinasi Wisata Sumbawa</h1>
+  </header>
+
+  <aside id="sidebar" class="sidebar">
+    <h2>🌊 Navigasi</h2>
+    <ul>
+      <li><a href="index.html">🏠 Beranda</a></li>
+      <li><a href="wisata.html">🏖️ Wisata</a></li>
+      <li><a href="profil.html">👩 Profil</a></li>
+      <li><a href="https://id.wikipedia.org/wiki/Pulau_Sumbawa" target="_blank">📚 Wikipedia</a></li>
+      <li><a href="https://maps.google.com?q=pulau+sumbawa" target="_blank">🗺️ Peta</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <section class="content">
+      <h2>🌅 Tempat Wisata Terbaik di Sumbawa</h2>
+      <div class="gallery">
+        <div><img src="https://source.unsplash.com/400x300/?sumbawa,beach" alt="Pantai Sumbawa"><p>Pantai Lakey</p></div>
+        <div><img src="https://source.unsplash.com/400x300/?tambora,mountain" alt="Gunung Tambora"><p>Gunung Tambora</p></div>
+        <div><img src="https://source.unsplash.com/400x300/?moyo,island" alt="Pulau Moyo"><p>Pulau Moyo</p></div>
+        <div><img src="https://source.unsplash.com/400x300/?waterfall,indonesia" alt="Air Terjun Jereweh"><p>Air Terjun Jereweh</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Eksplorasi Pulau Sumbawa | by Winanda Safitri</p>
+  </footer>
+
+  <script>
+    const sidebar = document.getElementById("sidebar");
+    const toggleBtn = document.getElementById("toggleBtn");
+    toggleBtn.addEventListener("click", () => sidebar.classList.toggle("active"));
+  </script>
+</body>
+</html>
